@@ -1,0 +1,5 @@
+{
+  "name": "Light Plumbing Services",
+  "description": "Professional plumbing services in Emene, Enugu. Repair, replacement, and new installations.",
+  "requestFramePermissions": ["geolocation"]
+}
